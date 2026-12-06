@@ -6,6 +6,9 @@
 
 Rhapsody in Green develops a music-theoretic sonification method that translates NDVI imagery into musical compositions. Rather than simply mapping individual data values to pitches, the method uses the geographic distribution and geometric patterns of Earth's vegetation—including geographic positions, land coverage, spatial greenness gradients, and greenness contours across geographic regions—to shape harmony, rhythm, and melody. The composition process aims to balance data fidelity and musical coherence by incorporating established music-theoretic principles, including diatonic scale structure, functional harmony, voice leading, and cadences. Applied to four seasonal NDVI images, the proposed method generates four musical compositions, presented as scores and audio clips. By transforming visual vegetation patterns into structured, musically coherent sound, Rhapsody in Green offers an alternative, multisensory way to explore Earth science beyond traditional visualizations.
 
+## Presentations
+
+
 <!--
 Objective
 Develop a music-theoretic sonification method that translates NASA NDVI imagery into musical compositions by using the geographic distribution and geometric patterns of Earth’s vegetation to shape harmony, rhythm, and melody
