@@ -12,7 +12,7 @@ This project studied scientific data sonification by translating NASA's Earthdat
   - [Code](./code/)
   - [Data: Near Real-Time Normalized Difference Vegetation Index (NDVI)](https://svs.gsfc.nasa.gov/5544/)
 - Sonified music
-  - [Musical scores](./code/data/scores/)
+  - [Musical scores](./scores.md)
   - [Audio clips](./code/data/audio/)
 -->
 
