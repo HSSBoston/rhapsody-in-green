@@ -2,10 +2,9 @@
   <img src="./images/logo.jpg" width="650" />
 </p>
 
-This project studied scientific data sonification by translating NASA's Earthdata into sound to provide a multisensory way to explore Earth science beyond traditional visualizations. It was conducted for [The Earth Information Jukebox Challenge](https://www.spaceappschallenge.org/2026/challenges/the-earth-information-jukebox/) at the [2026 NASA Space Apps Challenge](https://www.spaceappschallenge.org/2026/). 
+This project studied scientific data sonification by translating NASA's Earthdata into sound to provide a multisensory way to explore Earth science beyond traditional visualizations.
 
-NASA Space Apps Challenge is an annual hackathon event (or an innovation incubation and civic engagement program) where NASA puts out about 20 challenges for participants around the world to develop innovative solutions.
-
+<!--
 - [Official project webpage](https://www.spaceappschallenge.org/2026/find-a-team/rhapsody-in-green/?tab=project) at SpaceAppsChallenge.org
 - [7-page project summary](https://docs.google.com/presentation/d/1LIZ2PGalvjoC4rm9uehtp3AM97YpORLGtKrHORnwVF0/edit?usp=sharing)
     - [PDF version](./docs/space-apps-7slides.pdf): Audio clips do not work in this PDF version.
@@ -15,7 +14,7 @@ NASA Space Apps Challenge is an annual hackathon event (or an innovation incubat
 - Sonified music
   - [Musical scores](./code/data/scores/)
   - [Audio clips](./code/data/audio/)
-
+-->
 
 ## Project Summary
 
